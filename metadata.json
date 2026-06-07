@@ -1,0 +1,6 @@
+{
+  "name": "MamaJourney Tracker",
+  "description": "Interactive mobile pregnancy tracker simulator and Flutter production code exporter featuring week-by-week baby development, prenatal appointment logs, and localized dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
